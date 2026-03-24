@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="heading">
+      <h1>Student Registration Form</h1>
+    </div>
+
+    <div class="instructions">
+      <ul>
+        <li>All fields * must be filled</li>
+        <li>Use a valid email address</li>
+        <li>Use a valid phone number</li>
+      </ul>
+    </div>
+
+    <form id="studentForm" onsubmit="addStudent(event)">
+      <div class="row">
+        <label>Full Name *</label>
+        <input
+          type="text"
+          name="fullName"
+          placeholder="Enter full name"
+          required
+        />
+      </div>
+
+      <div class="row">
+        <label>Email *</label>
+        <input type="email" name="email" placeholder="Enter email" required />
+      </div>
+
+      <div class="row">
+        <label>Phone *</label>
+        <input
+          type="number"
+          name="phone"
+          placeholder="Enter phone number"
+          required
+        />
+      </div>
+
+      <div class="row">
+        <label>Gender *</label>
+        <div class="gender">
+          <label><input type="radio" name="gender" value="Male" /> Male</label>
+          <label
+            ><input type="radio" name="gender" value="Female" /> Female</label
+          >
+        </div>
+      </div>
+
+      <div class="row">
+        <label>Course *</label>
+        <select name="course" required>
+          <option value="">Select Course</option>
+          <option value="Full_Stack">Full_Stack</option>
+          <option value="FrontEnd">FrontEnd</option>
+          <option value="BackEnd">BackEnd</option>
+        </select>
+      </div>
+
+      <div class="btn-container">
+        <button type="submit" id="submitBtn">Submit</button>
+      </div>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>
